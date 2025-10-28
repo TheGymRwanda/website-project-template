@@ -1,9 +1,11 @@
+
+</html>
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/dist/output.css">
+    
     <title>Website project template</title>
 </head>
 <script>
@@ -16,16 +18,23 @@
     }
 
     window.onload = () => {
-        loadComponents('header', 'src/sections/header.html');
-        loadComponents('hero', 'src/sections/hero.html');
-        loadComponents('contact', 'src/sections/contact.html');
-        loadComponents('footer', 'src/sections/footer.html');
+        loadComponents('header', '../src/sections/header.html');
+        loadComponents('hero', '../src/sections/hero.html');
+        loadComponents('reference','../src/sections/reference.html')
+          loadComponents('about', '../src/sections/about.html');
+        loadComponents('services', '../src/sections/services.html');
+        loadComponents('footer', '/sections/footer.html');
+        loadComponents('screen2-header', '../src/sections/screen2/Header.html');
     }
 </script>
-<body>
-    <div id="header"></div>
+<body class="relative">
+  <!-- Pages -->
+    <div class="sticky top-0 z-50" id="header"></div>
     <div id="hero"></div>
-    <div id="contact"></div>
+     <div id="about"></div>
+    <div id="services"></div>
+    <div id="reference"></div>
     <div id="footer"></div>
+    <script type="module" src="/src/main.js"></script>
 </body>
 </html>
